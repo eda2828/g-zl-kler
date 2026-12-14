@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIZYON OPTİK | Modern Gözlük Koleksiyonu & Rehberi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigasyon -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">VİZYON<span>OPTİK</span></a>
+            <nav class="nav-links">
+                <a href="#koleksiyon">Koleksiyon</a>
+                <a href="#yuz-tipi">Yüz Tipi Rehberi</a>
+                <a href="#cam-teknolojileri">Cam Teknolojileri</a>
+                <a href="#iletisim">İletişim</a>
+            </nav>
+            <button class="cart-btn" id="cartBtn">Sepet (<span id="cartCount">0</span>)</button>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">2026 Yeni Sezon</span>
+                <h1>Dünyaya Net ve Tarz Sahibi Bir Bakış</h1>
+                <p>El işçiliği asetat çerçeveler, ultra hafif titanyum tasarımlar ve mavi ışık korumalı akıllı camlarla göz sağlığınızı ve stilinizi bir araya getirin.</p>
+                <div class="hero-btns">
+                    <a href="#koleksiyon" class="btn btn-primary">Koleksiyonu Keşfet</a>
+                    <a href="#yuz-tipi" class="btn btn-outline">Yüz Tipini Bul</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card-preview">
+                    <svg viewBox="0 0 300 120" class="glasses-svg">
+                        <rect x="20" y="30" width="100" height="65" rx="18" fill="none" stroke="#1e293b" stroke-width="8"/>
+                        <rect x="180" y="30" width="100" height="65" rx="18" fill="none" stroke="#1e293b" stroke-width="8"/>
+                        <path d="M120 50 Q150 38 180 50" fill="none" stroke="#1e293b" stroke-width="7"/>
+                        <line x1="5" y1="45" x2="20" y2="45" stroke="#1e293b" stroke-width="7"/>
+                        <line x1="280" y1="45" x2="295" y2="45" stroke="#1e293b" stroke-width="7"/>
+                        <rect x="28" y="38" width="84" height="49" rx="12" fill="rgba(56, 189, 248, 0.2)"/>
+                        <rect x="188" y="38" width="84" height="49" rx="12" fill="rgba(56, 189, 248, 0.2)"/>
+                    </svg>
+                    <p class="preview-caption">Milano Serisi — Titanyum & Asetat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Koleksiyon & Filtreleme -->
+    <section id="koleksiyon" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Öne Çıkan Modeller</h2>
+                <p>Kullanım amacınıza göre filtreleyerek size en uygun modeli seçin.</p>
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">Tümü</button>
+                    <button class="filter-btn" data-filter="gunes">Güneş Gözlüğü</button>
+                    <button class="filter-btn" data-filter="optik">Optik Çerçeve</button>
+                    <button class="filter-btn" data-filter="mavi-isik">Mavi Işık Korumalı</button>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Ürünler JS ile yüklenecek -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Yüz Tipi Rehberi -->
+    <section id="yuz-tipi" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Yüz Tipinize Göre Gözlük Seçimi</h2>
+                <p>Yüz hatlarınızı dengeleyen doğru çerçeve formunu keşfedin.</p>
+            </div>
+            <div class="face-guide-grid">
+                <div class="guide-card">
+                    <h3>Yuvarlak Yüz</h3>
+                    <p><strong>Önerilen:</strong> Köşeli, dikdörtgen ve Wayfarer çerçeveler.</p>
+                    <p class="tip">Keskin hatlar yüzünüze daha uzun ve ince bir görünüm kazandırır.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>Kare Yüz</h3>
+                    <p><strong>Önerilen:</strong> Yuvarlak, oval ve Aviator (damla) modeller.</p>
+                    <p class="tip">Kavisli çerçeveler güçlü çene ve alın hatlarını yumuşatır.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>Oval Yüz</h3>
+                    <p><strong>Önerilen:</strong> Neredeyse tüm çerçeve tipleri (Cat-Eye, Geometrik).</p>
+                    <p class="tip">Dengeli oranlar sayesinde hem klasik hem avangart tasarımları rahatlıkla taşıyabilirsiniz.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>Kalp Yüz</h3>
+                    <p><strong>Önerilen:</strong> Alt kısmı geniş, çerçevesiz veya ince metal modeller.</p>
+                    <p class="tip">Alın genişliğini dengeleyerek dikkati göz çevresine toplar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cam Teknolojileri -->
+    <section id="cam-teknolojileri" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cam Teknolojileri</h2>
+                <p>Göz konforunu en üst düzeye çıkaran optik kaplamalar.</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <div class="tech-icon">UV400</div>
+                    <h3>Tam UV Koruması</h3>
+                    <p>Zararlı UVA ve UVB ışınlarının %100'ünü bloke ederek retina sağlığını korur.</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">BLUE</div>
+                    <h3>Mavi Işık Filtresi</h3>
+                    <p>Bilgisayar ve telefon ekranlarından yayılan zararlı mavi ışığı süzerek göz yorgunluğunu azaltır.</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">POL</div>
+                    <h3>Polarize Katman</h3>
+                    <p>Su, asfalt ve cam yüzeylerden yansıyan parlamaları ortadan kaldırarak sürüş güvenliği sağlar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim & Randevu -->
+    <section id="iletisim" class="section bg-dark text-white">
+        <div class="container contact-grid">
+            <div>
+                <h2>Ücretsiz Stil Danışmanlığı</h2>
+                <p>Hangi çerçevenin size yakışacağından emin değil misiniz? Uzman optisyenlerimizden randevu alın.</p>
+                <ul class="contact-info">
+                    <li><strong>Adres:</strong> Bağdat Caddesi No: 142, Kadıköy / İstanbul</li>
+                    <li><strong>Telefon:</strong> 0216 555 01 99</li>
+                    <li><strong>Çalışma Saatleri:</strong> Pzt - Cmt: 10:00 - 20:00</li>
+                </ul>
+            </div>
+            <form id="contactForm" class="contact-form">
+                <input type="text" placeholder="Adınız Soyadınız" required>
+                <input type="email" placeholder="E-posta Adresiniz" required>
+                <select required>
+                    <option value="">İlgilendiğiniz Kategori</option>
+                    <option value="gunes">Güneş Gözlüğü</option>
+                    <option value="optik">Numaralı Optik Çerçeve</option>
+                    <option value="mavi-isik">Bilgisayar / Mavi Işık Gözlüğü</option>
+                </select>
+                <textarea rows="3" placeholder="Mesajınız veya notunuz..."></textarea>
+                <button type="submit" class="btn btn-primary w-100">Randevu Talebi Gönder</button>
+                <p id="formFeedback" class="feedback-msg"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Vizyon Optik. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Sepet Modalı -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Alışveriş Sepetiniz</h3>
+                <button id="closeModal" class="close-btn">&times;</button>
+            </div>
+            <div id="cartItems" class="cart-items">
+                <p class="empty-msg">Sepetiniz şu an boş.</p>
+            </div>
+            <div class="modal-footer">
+                <div class="total-row">
+                    <span>Toplam:</span>
+                    <strong id="cartTotal">0 ₺</strong>
+                </div>
+                <button id="checkoutBtn" class="btn btn-primary w-100">Siparişi Tamamla</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
